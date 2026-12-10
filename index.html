@@ -1096,7 +1096,6 @@ var URL_BOTON_P4='#dia-04';
 var URL_BOTON_P6='#dia-06';
 var URL_BOTON_P7='#dia-07';
 var NAVBTN=[
-{when:'seal-form',text:'¿Quieres aprender a usar tu sello? Clic aquí',href:URL_BOTON_P2},
 {when:'p2-sello-txt',text:'¿Quieres ver cómo suena tu frase con tu sello? Clic aquí',href:URL_BOTON_P3},
 {when:'fx-form',text:'¿Quieres aprender a usar este prompt? Clic aquí',href:URL_BOTON_P4},
 {when:'gx-form',text:'¿Quieres saber qué se está moviendo en tu nicho? Clic aquí',href:URL_BOTON_P6},
@@ -1114,6 +1113,8 @@ function addNavBtns(){
  if(gx&&!stage.dataset.tutbtn){stage.dataset.tutbtn='1';var u='#';try{if(typeof URL_TUTORIAL_PROMPT!=='undefined'&&URL_TUTORIAL_PROMPT)u=URL_TUTORIAL_PROMPT;}catch(e){}var a5=document.createElement('a');a5.className='como-usar-btn';a5.href=u;if(u!=='#'){a5.target='_blank';a5.rel='noopener';}a5.textContent='¿Quieres aprender a usar este guion? Clic aquí';var sec5=gx.closest('section')||stage;if(window.getComputedStyle(sec5).position==='static')sec5.style.position='relative';sec5.appendChild(a5);}
  var sf=document.getElementById('seal-form');
  if(sf&&!document.getElementById('p1-video-btn')){var a1=document.createElement('a');a1.id='p1-video-btn';a1.className='como-usar-btn';a1.href=URL_BOTON_P1;a1.target='_blank';a1.rel='noopener';a1.textContent='¿Quieres ver cómo funciona tu sello? Clic aquí';var sec1=sf.closest('section')||stage;if(window.getComputedStyle(sec1).position==='static')sec1.style.position='relative';sec1.appendChild(a1);}
+ var p2h=document.getElementById('p2-sello-txt');
+ if(p2h&&!document.getElementById('p2-usar-btn')){var a2=document.createElement('a');a2.id='p2-usar-btn';a2.className='como-usar-btn';a2.href=URL_BOTON_P2;a2.textContent='¿Quieres aprender a usar tu sello? Clic aquí';var sec2=p2h.closest('section')||stage;if(window.getComputedStyle(sec2).position==='static')sec2.style.position='relative';sec2.appendChild(a2);}
 }
 function init(){
  addDiagrams();addNavBtns();
